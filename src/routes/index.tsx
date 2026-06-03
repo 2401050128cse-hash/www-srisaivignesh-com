@@ -1,29 +1,308 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight, MapPin } from "lucide-react";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
-    ],
-  }),
-  component: Index,
+  component: Portfolio,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+const NAV = [
+  ["work", "Work"],
+  ["projects", "Projects"],
+  ["skills", "Skills"],
+  ["education", "Education"],
+  ["contact", "Contact"],
+];
+
+function Portfolio() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen grain">
+      {/* Top nav */}
+      <header className="sticky top-0 z-40 backdrop-blur-md bg-background/70 border-b border-border">
+        <div className="mx-auto max-w-6xl px-6 h-14 flex items-center justify-between">
+          <a href="#top" className="font-display text-lg tracking-tight">
+            SSV<span className="text-accent">.</span>Kadiyala
+          </a>
+          <nav className="hidden md:flex gap-8 text-sm text-muted-foreground">
+            {NAV.map(([id, label]) => (
+              <a key={id} href={`#${id}`} className="hover:text-foreground transition-colors">
+                {label}
+              </a>
+            ))}
+          </nav>
+          <a
+            href="mailto:kssvignesh1999@gmail.com"
+            className="text-sm inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-ink text-background hover:bg-accent transition-colors"
+          >
+            Get in touch <ArrowUpRight className="w-3.5 h-3.5" />
+          </a>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <section id="top" className="mx-auto max-w-6xl px-6 pt-20 pb-28">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground mb-8">
+          ◍ Vijayawada, India · Available for opportunities
+        </p>
+        <h1 className="font-display text-[clamp(2.75rem,9vw,7rem)] leading-[0.95] tracking-tight text-ink">
+          Sri Sai Vignesh<br />
+          <span className="italic font-normal text-accent">Kadiyala.</span>
+        </h1>
+        <div className="mt-10 grid md:grid-cols-12 gap-8 items-start">
+          <p className="md:col-span-7 text-xl md:text-2xl leading-relaxed text-foreground/85 font-display">
+            Associate QA Engineer with 1.4 years at Gemini Consulting, and an M.Tech
+            researcher in <em>AI &amp; Data Science</em> — building reliable software
+            and clinically actionable ML systems.
+          </p>
+          <div className="md:col-span-5 md:pl-8 md:border-l border-border space-y-4 text-sm">
+            <Stat k="Experience" v="1y 4m · QA Automation" />
+            <Stat k="Current" v="M.Tech AI & DS, KLU" />
+            <Stat k="Stack" v="Selenium · TestNG · Python · PyTorch" />
+            <Stat k="Certified" v="AWS · Aviatrix · Oracle Fusion" />
+          </div>
+        </div>
+      </section>
+
+      <div className="rule mx-auto max-w-6xl" />
+
+      {/* Work */}
+      <Section id="work" eyebrow="01 — Experience" title="Work">
+        <div className="space-y-12">
+          <Role
+            company="Gemini Consulting & Services Pvt. Ltd."
+            title="Associate QA Engineer — Automation"
+            period="Mar 2023 — Aug 2024"
+            location="Hyderabad"
+            bullets={[
+              "Built and maintained Selenium WebDriver + TestNG automation suites with the Page Object Model, integrated into Jenkins CI via Maven.",
+              "Executed regression, smoke and functional cycles across QA environments; triaged and escalated critical defects to dev teams.",
+              "Owned test scripts end-to-end: element locators, WebDriver methods, Java + TestNG annotations, debugging and enhancements.",
+              "Partnered with clients and BAs in weekly status reviews; delivered individual contributor tasks on time with quality.",
+            ]}
+            tags={["Selenium", "TestNG", "Java", "Maven", "Jenkins", "JIRA", "POM"]}
+          />
+          <Role
+            company="Gemini Consulting & Services — Drupal Engagement"
+            title="Manual Tester"
+            period="Sep 2023 — Dec 2023"
+            location="Hyderabad · Team of 4"
+            bullets={[
+              "Authored test cases, executed manual test cycles and tracked defects in JIRA.",
+              "Modified database stored procedures, functions and triggers per evolving requirements.",
+              "Customized reports and provided technical support and training to end users.",
+            ]}
+            tags={["Manual QA", "JIRA", "SQL", "Drupal"]}
+          />
+        </div>
+      </Section>
+
+      <div className="rule mx-auto max-w-6xl" />
+
+      {/* Projects */}
+      <Section id="projects" eyebrow="02 — Selected Project" title="Research">
+        <article className="grid md:grid-cols-12 gap-8">
+          <div className="md:col-span-4">
+            <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">2024 — Thesis</p>
+            <p className="mt-2 text-sm text-muted-foreground">PyTorch · Vision Transformers · Multi-modal · Docker · Flask</p>
+          </div>
+          <div className="md:col-span-8">
+            <h3 className="font-display text-3xl md:text-4xl leading-tight text-ink">
+              Advanced fracture diagnosis using a Hierarchical Vision Transformer
+              with Cross-Modal Attention.
+            </h3>
+            <p className="mt-5 text-foreground/80 leading-relaxed">
+              An H-VT classification system fusing X-ray, CT and MRI inputs through
+              CNN + transformer architectures and cross-modal attention. Layered
+              uncertainty quantification and explainable AI — attention maps,
+              feature attribution and interactive probing — to earn clinical trust.
+            </p>
+            <div className="mt-8 grid grid-cols-3 gap-4">
+              <Metric value="96.1%" label="Multi-modal accuracy" />
+              <Metric value="92.3%" label="Single-modality accuracy" />
+              <Metric value="−93%" label="Diagnostic time" />
+            </div>
+            <p className="mt-6 text-sm text-muted-foreground">
+              Validated on 54,900 images across a multi-center dataset. Deployed
+              via cloud + edge with Docker and Flask APIs; 93% of outputs rated
+              clinically actionable by specialists.
+            </p>
+          </div>
+        </article>
+      </Section>
+
+      <div className="rule mx-auto max-w-6xl" />
+
+      {/* Skills */}
+      <Section id="skills" eyebrow="03 — Toolkit" title="Skills">
+        <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
+          <SkillBlock label="Languages" items={["Java", "Python", "DSA (Basics)", "SAP BASIS"]} />
+          <SkillBlock label="QA & Automation" items={["Selenium WebDriver", "TestNG", "JUnit", "POM", "Maven", "Jenkins", "Postman", "API Testing"]} />
+          <SkillBlock label="Data & ML" items={["NumPy", "Pandas", "PyTorch", "Vision Transformers", "Multi-modal Fusion"]} />
+          <SkillBlock label="Databases" items={["MySQL", "MongoDB", "SAP HANA 2.0", "MS SQL"]} />
+          <SkillBlock label="ERP / Platforms" items={["S/4 HANA 1909", "ECC 6.0", "NetWeaver 7.5", "BW", "CRM", "SOLMAN", "SAP GUI 740/760"]} />
+          <SkillBlock label="Certifications" items={[
+            "AWS Certified Cloud Practitioner",
+            "AWS Well-Architected Proficient",
+            "Aviatrix ACE Associate",
+            "Oracle Fusion Cloud ERP",
+            "Jenkins CI/CD — Great Learning",
+            "Scrum Fundamentals (SFC)",
+          ]} />
+        </div>
+      </Section>
+
+      <div className="rule mx-auto max-w-6xl" />
+
+      {/* Education */}
+      <Section id="education" eyebrow="04 — Academics" title="Education">
+        <div className="space-y-8">
+          <EduRow
+            degree="M.Tech in AI & Data Science"
+            school="KLU University, Vaddeswaram"
+            period="2024 — 2026"
+            score="CGPA 8.92 / 10"
+          />
+          <EduRow
+            degree="B.Tech in Mechanical Engineering"
+            school="VLITS · JNTUK, Guntur"
+            period="2017 — 2022"
+            score="CGPA 6.75 / 10"
+          />
+          <EduRow
+            degree="Senior Secondary"
+            school="Vignan Junior College, Guntur"
+            period="2015 — 2017"
+            score="70.7%"
+          />
+        </div>
+      </Section>
+
+      <div className="rule mx-auto max-w-6xl" />
+
+      {/* Contact */}
+      <section id="contact" className="mx-auto max-w-6xl px-6 py-28">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">05 — Contact</p>
+        <h2 className="mt-4 font-display text-5xl md:text-7xl leading-[0.95] text-ink">
+          Let's <span className="italic text-accent">build</span><br />something reliable.
+        </h2>
+        <div className="mt-12 grid md:grid-cols-2 gap-8">
+          <ContactCard icon={<Mail className="w-4 h-4" />} label="Email" value="kssvignesh1999@gmail.com" href="mailto:kssvignesh1999@gmail.com" />
+          <ContactCard icon={<Phone className="w-4 h-4" />} label="Phone" value="+91 63029 12083" href="tel:+916302912083" />
+          <ContactCard icon={<Linkedin className="w-4 h-4" />} label="LinkedIn" value="sri-sai-vignesh-kadiyala" href="https://linkedin.com/in/sri-sai-vignesh-kadiyala-1b0633191" />
+          <ContactCard icon={<Github className="w-4 h-4" />} label="GitHub" value="VigneshKadiyala9999" href="https://github.com/VigneshKadiyala9999" />
+        </div>
+        <div className="mt-12 flex items-center gap-2 text-sm text-muted-foreground">
+          <MapPin className="w-4 h-4" /> Vijayawada, Krishna · Open to relocation
+        </div>
+      </section>
+
+      <footer className="border-t border-border">
+        <div className="mx-auto max-w-6xl px-6 py-8 flex flex-wrap items-center justify-between gap-4 text-xs text-muted-foreground font-mono">
+          <span>© {new Date().getFullYear()} Sri Sai Vignesh Kadiyala</span>
+          <span>Crafted with care · Vijayawada → World</span>
+        </div>
+      </footer>
     </div>
+  );
+}
+
+function Section({ id, eyebrow, title, children }: { id: string; eyebrow: string; title: string; children: React.ReactNode }) {
+  return (
+    <section id={id} className="mx-auto max-w-6xl px-6 py-24">
+      <div className="grid md:grid-cols-12 gap-8 mb-14">
+        <p className="md:col-span-4 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground pt-2">{eyebrow}</p>
+        <h2 className="md:col-span-8 font-display text-5xl md:text-6xl text-ink">{title}</h2>
+      </div>
+      <div className="md:pl-[33.333%]">{children}</div>
+    </section>
+  );
+}
+
+function Stat({ k, v }: { k: string; v: string }) {
+  return (
+    <div className="flex justify-between gap-4 border-b border-border pb-3">
+      <span className="font-mono text-xs uppercase tracking-wider text-muted-foreground">{k}</span>
+      <span className="text-right text-foreground">{v}</span>
+    </div>
+  );
+}
+
+function Role({ company, title, period, location, bullets, tags }: {
+  company: string; title: string; period: string; location: string; bullets: string[]; tags: string[];
+}) {
+  return (
+    <article className="group">
+      <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+        <h3 className="font-display text-2xl md:text-3xl text-ink">{company}</h3>
+        <span className="font-mono text-xs text-muted-foreground">{period}</span>
+      </div>
+      <p className="text-sm text-muted-foreground mb-5">{title} · {location}</p>
+      <ul className="space-y-2.5 text-foreground/85">
+        {bullets.map((b, i) => (
+          <li key={i} className="flex gap-3">
+            <span className="font-mono text-xs text-accent pt-1.5">{String(i + 1).padStart(2, "0")}</span>
+            <span className="leading-relaxed">{b}</span>
+          </li>
+        ))}
+      </ul>
+      <div className="mt-5 flex flex-wrap gap-1.5">
+        {tags.map((t) => (
+          <span key={t} className="font-mono text-[11px] px-2 py-1 border border-border rounded-full text-muted-foreground">{t}</span>
+        ))}
+      </div>
+    </article>
+  );
+}
+
+function Metric({ value, label }: { value: string; label: string }) {
+  return (
+    <div className="border-t border-border pt-3">
+      <div className="font-display text-3xl md:text-4xl text-accent">{value}</div>
+      <div className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground mt-1">{label}</div>
+    </div>
+  );
+}
+
+function SkillBlock({ label, items }: { label: string; items: string[] }) {
+  return (
+    <div>
+      <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">{label}</p>
+      <ul className="flex flex-wrap gap-x-4 gap-y-1.5 text-foreground/90">
+        {items.map((it) => (
+          <li key={it} className="text-base">{it}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function EduRow({ degree, school, period, score }: { degree: string; school: string; period: string; score: string }) {
+  return (
+    <div className="grid md:grid-cols-12 gap-4 items-baseline border-b border-border pb-6">
+      <p className="md:col-span-2 font-mono text-xs text-muted-foreground">{period}</p>
+      <div className="md:col-span-7">
+        <h3 className="font-display text-xl text-ink">{degree}</h3>
+        <p className="text-sm text-muted-foreground mt-1">{school}</p>
+      </div>
+      <p className="md:col-span-3 md:text-right font-mono text-sm text-accent">{score}</p>
+    </div>
+  );
+}
+
+function ContactCard({ icon, label, value, href }: { icon: React.ReactNode; label: string; value: string; href: string }) {
+  return (
+    <a
+      href={href}
+      target={href.startsWith("http") ? "_blank" : undefined}
+      rel="noreferrer"
+      className="group block p-6 border border-border rounded-md bg-surface hover:bg-ink hover:text-background transition-colors"
+    >
+      <div className="flex items-center justify-between">
+        <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider opacity-70">
+          {icon} {label}
+        </div>
+        <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
+      </div>
+      <p className="mt-3 font-display text-xl">{value}</p>
+    </a>
   );
 }
