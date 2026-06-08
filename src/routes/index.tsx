@@ -107,6 +107,18 @@ function Portfolio() {
             ]}
             tags={["Manual QA", "JIRA", "SQL", "Drupal"]}
           />
+          <Role
+            company="AORS — Internship"
+            title="AI & NLP · Build & Deploy Chatbots"
+            period="Feb 2026 — Apr 2026"
+            location="Remote · 3 months · Cert No. AORSDCN357"
+            bullets={[
+              "Built and deployed conversational AI chatbots end-to-end using Python, NLP techniques and prompt engineering.",
+              "Designed intent flows, response handling and deployment pipelines for production-ready chatbot applications.",
+              "Recognised for performance, dedication and successful project delivery; certificate awarded 27 May 2026.",
+            ]}
+            tags={["Python", "NLP", "Conversational AI", "Prompt Engineering", "Chatbots"]}
+          />
         </div>
       </Section>
 
