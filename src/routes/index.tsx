@@ -164,6 +164,7 @@ function Portfolio() {
           ]} />
           <SkillBlock label="Soft Skills" items={["Teamwork", "Problem Solving", "Time Management", "Adaptability"]} />
           <SkillBlock label="Interests" items={["Badminton", "Technology", "Travelling"]} />
+          <SkillBlock label="Languages" items={["English", "Telugu", "Hindi"]} />
         </div>
       </Section>
 
