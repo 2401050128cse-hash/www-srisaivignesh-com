@@ -162,6 +162,8 @@ function Portfolio() {
             "Jenkins CI/CD — Great Learning",
             "Scrum Fundamentals (SFC)",
           ]} stacked />
+          <SkillBlock label="Soft Skills" items={["Teamwork", "Problem Solving", "Time Management", "Adaptability"]} />
+          <SkillBlock label="Interests" items={["Badminton", "Technology", "Travelling"]} />
         </div>
       </Section>
 
