@@ -177,7 +177,7 @@ function Portfolio() {
             degree="M.Tech in AI & Data Science"
             school="KLU University, Vaddeswaram"
             period="2024 — 2026"
-            score="CGPA 8.92 / 10"
+            score="CGPA 9.00 / 10"
           />
           <EduRow
             degree="B.Tech in Mechanical Engineering"
