@@ -277,15 +277,21 @@ function Metric({ value, label }: { value: string; label: string }) {
   );
 }
 
-function SkillBlock({ label, items }: { label: string; items: string[] }) {
+function SkillBlock({ label, items, stacked = false }: { label: string; items: string[]; stacked?: boolean }) {
   return (
     <div>
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">{label}</p>
-      <ul className="flex flex-wrap gap-x-4 gap-y-1.5 text-foreground/90">
-        {items.map((it) => (
-          <li key={it} className="text-base">{it}</li>
-        ))}
-      </ul>
+      {stacked ? (
+        <ul className="space-y-1.5 text-foreground/90">
+          {items.map((it) => (
+            <li key={it} className="text-base">{it}</li>
+          ))}
+        </ul>
+      ) : (
+        <p className="text-base text-foreground/90 leading-relaxed">
+          {items.join(", ")}
+        </p>
+      )}
     </div>
   );
 }
