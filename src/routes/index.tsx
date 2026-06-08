@@ -63,7 +63,16 @@ function Portfolio() {
           </div>
         </div>
         <div className="mt-16 grid md:grid-cols-12 gap-8 items-start">
-          <div className="md:col-span-7" />
+          <div className="md:col-span-7">
+            <p className="text-base md:text-lg text-foreground/80 leading-relaxed">
+              QA Automation Engineer with 1+ years in Selenium WebDriver, Java, TestNG, Maven,
+              Jenkins, Jira and API testing — with exposure to SAP BASIS operations and AI &
+              data science. I design and execute manual and automated test cases, track defects
+              and ship in agile teams, with a strong interest in test automation frameworks,
+              SAP system administration and data-driven AI solutions. Driven by continuous
+              learning and improving software reliability through automation and intelligent systems.
+            </p>
+          </div>
           <div className="md:col-span-5 md:pl-8 md:border-l border-border space-y-4 text-sm">
             <Stat k="Experience" v="1y 4m · QA Automation" />
             <Stat k="Current" v="M.Tech AI & DS, KLU" />
