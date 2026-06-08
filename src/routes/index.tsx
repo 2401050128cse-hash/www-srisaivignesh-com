@@ -108,6 +108,18 @@ function Portfolio() {
             tags={["Manual QA", "JIRA", "SQL", "Drupal"]}
           />
           <Role
+            company="Willsys Technologies — Internship"
+            title="SAP BASIS & SAP Security · Trainee"
+            period="Dec 2023 — May 2024"
+            location="6 months · Training + real-time project"
+            bullets={[
+              "Trained end-to-end on SAP system architecture, installation, configuration, client administration, transport management, monitoring and performance tuning.",
+              "Hands-on with SAP Security: user management, role design, authorisation objects and system security controls.",
+              "Completed real-time project practice and interview preparation for SAP support roles.",
+            ]}
+            tags={["SAP GUI", "STMS", "Solution Manager", "SM21", "SM50/SM51", "SM37", "SU01", "SPRO"]}
+          />
+          <Role
             company="AORS — Internship"
             title="AI & NLP · Build & Deploy Chatbots"
             period="Feb 2026 — Apr 2026"
