@@ -74,7 +74,6 @@ function Portfolio() {
             <Stat k="Stack" v="Selenium · TestNG · Python · PyTorch" />
             <Stat k="Certified" v="AWS · Aviatrix · Oracle Fusion" />
           </div>
-          </div>
         </div>
       </section>
 
