@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Mail, Phone, Linkedin, Github, ArrowUpRight, MapPin } from "lucide-react";
+import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   component: Portfolio,
@@ -43,11 +44,25 @@ function Portfolio() {
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground mb-8">
           ◍ Vijayawada, India · Available for opportunities
         </p>
-        <h1 className="font-display text-[clamp(2.75rem,9vw,7rem)] leading-[0.95] tracking-tight text-ink">
-          Sri Sai Vignesh<br />
-          <span className="italic font-normal text-accent">Kadiyala.</span>
-        </h1>
-        <div className="mt-10 grid md:grid-cols-12 gap-8 items-start">
+        <div className="grid md:grid-cols-12 gap-8 items-end">
+          <h1 className="md:col-span-8 font-display text-[clamp(2.75rem,9vw,7rem)] leading-[0.95] tracking-tight text-ink">
+            Sri Sai Vignesh<br />
+            <span className="italic font-normal text-accent">Kadiyala.</span>
+          </h1>
+          <div className="md:col-span-4 relative">
+            <div className="aspect-[4/5] overflow-hidden rounded-sm border border-border bg-surface">
+              <img
+                src={vigneshPhoto.url}
+                alt="Sri Sai Vignesh Kadiyala — portrait"
+                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+              />
+            </div>
+            <p className="absolute -bottom-3 -left-3 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground bg-background px-2 py-1 border border-border">
+              ◍ 2026
+            </p>
+          </div>
+        </div>
+        <div className="mt-16 grid md:grid-cols-12 gap-8 items-start">
           <p className="md:col-span-7 text-xl md:text-2xl leading-relaxed text-foreground/85 font-display">
             Associate QA Engineer with 1.4 years at Gemini Consulting, and an M.Tech
             researcher in <em>AI &amp; Data Science</em> — building reliable software
@@ -58,6 +73,7 @@ function Portfolio() {
             <Stat k="Current" v="M.Tech AI & DS, KLU" />
             <Stat k="Stack" v="Selenium · TestNG · Python · PyTorch" />
             <Stat k="Certified" v="AWS · Aviatrix · Oracle Fusion" />
+          </div>
           </div>
         </div>
       </section>
