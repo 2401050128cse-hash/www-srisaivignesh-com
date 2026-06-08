@@ -118,7 +118,7 @@ function Portfolio() {
           <article className="grid md:grid-cols-12 gap-8">
             <div className="md:col-span-4">
               <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">2024 — Thesis</p>
-              <p className="mt-2 text-sm text-muted-foreground">PyTorch · Vision Transformers · Multi-modal · Docker · Flask</p>
+              <p className="mt-2 text-sm text-muted-foreground">PyTorch · H-VT · Cross-Modal Attention · OpenCV · MONAI · Grad-CAM</p>
             </div>
             <div className="md:col-span-8">
               <h3 className="font-display text-3xl md:text-4xl leading-tight text-ink">
@@ -141,6 +141,11 @@ function Portfolio() {
                 via cloud + edge with Docker and Flask APIs; 93% of outputs rated
                 clinically actionable by specialists.
               </p>
+              <div className="mt-6 flex flex-wrap gap-1.5">
+                {["Python", "PyTorch", "H-VT", "Cross-Modal Attention", "OpenCV", "MONAI", "Grad-CAM"].map((t) => (
+                  <span key={t} className="font-mono text-[11px] px-2 py-1 border border-border rounded-full text-muted-foreground">{t}</span>
+                ))}
+              </div>
             </div>
           </article>
 
