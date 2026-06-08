@@ -149,9 +149,9 @@ function Portfolio() {
       {/* Skills */}
       <Section id="skills" eyebrow="03 — Toolkit" title="Skills">
         <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
-          <SkillBlock label="Languages" items={["Java", "Python", "DSA (Basics)", "SAP BASIS"]} />
+          <SkillBlock label="Programming Languages" items={["Java", "Python", "DSA (Basics)", "SAP BASIS"]} />
           <SkillBlock label="QA & Automation" items={["Selenium WebDriver", "TestNG", "JUnit", "POM", "Maven", "Jenkins", "Postman", "API Testing"]} />
-          <SkillBlock label="Data & ML" items={["NumPy", "Pandas", "PyTorch", "Vision Transformers", "Multi-modal Fusion"]} />
+          <SkillBlock label="Data & ML" items={["NumPy", "Pandas", "PyTorch", "Vision Transformers"]} />
           <SkillBlock label="Databases" items={["MySQL", "MongoDB", "SAP HANA 2.0", "MS SQL"]} />
           <SkillBlock label="ERP / Platforms" items={["S/4 HANA 1909", "ECC 6.0", "NetWeaver 7.5", "BW", "CRM", "SOLMAN", "SAP GUI 740/760"]} />
           <SkillBlock label="Certifications" items={[
@@ -161,7 +161,7 @@ function Portfolio() {
             "Oracle Fusion Cloud ERP",
             "Jenkins CI/CD — Great Learning",
             "Scrum Fundamentals (SFC)",
-          ]} />
+          ]} stacked />
         </div>
       </Section>
 
@@ -277,15 +277,21 @@ function Metric({ value, label }: { value: string; label: string }) {
   );
 }
 
-function SkillBlock({ label, items }: { label: string; items: string[] }) {
+function SkillBlock({ label, items, stacked = false }: { label: string; items: string[]; stacked?: boolean }) {
   return (
     <div>
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">{label}</p>
-      <ul className="flex flex-wrap gap-x-4 gap-y-1.5 text-foreground/90">
-        {items.map((it) => (
-          <li key={it} className="text-base">{it}</li>
-        ))}
-      </ul>
+      {stacked ? (
+        <ul className="space-y-1.5 text-foreground/90">
+          {items.map((it) => (
+            <li key={it} className="text-base">{it}</li>
+          ))}
+        </ul>
+      ) : (
+        <p className="text-base text-foreground/90 leading-relaxed">
+          {items.join(", ")}
+        </p>
+      )}
     </div>
   );
 }
