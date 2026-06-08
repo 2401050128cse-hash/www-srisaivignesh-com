@@ -141,6 +141,11 @@ function Portfolio() {
                 via cloud + edge with Docker and Flask APIs; 93% of outputs rated
                 clinically actionable by specialists.
               </p>
+              <div className="mt-6 flex flex-wrap gap-1.5">
+                {["Python", "PyTorch", "H-VT", "Cross-Modal Attention", "OpenCV", "MONAI", "Grad-CAM"].map((t) => (
+                  <span key={t} className="font-mono text-[11px] px-2 py-1 border border-border rounded-full text-muted-foreground">{t}</span>
+                ))}
+              </div>
             </div>
           </article>
 
