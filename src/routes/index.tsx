@@ -63,11 +63,7 @@ function Portfolio() {
           </div>
         </div>
         <div className="mt-16 grid md:grid-cols-12 gap-8 items-start">
-          <p className="md:col-span-7 text-xl md:text-2xl leading-relaxed text-foreground/85 font-display">
-            Associate QA Engineer with 1.4 years at Gemini Consulting, and an M.Tech
-            researcher in <em>AI &amp; Data Science</em> — building reliable software
-            and clinically actionable ML systems.
-          </p>
+          <div className="md:col-span-7" />
           <div className="md:col-span-5 md:pl-8 md:border-l border-border space-y-4 text-sm">
             <Stat k="Experience" v="1y 4m · QA Automation" />
             <Stat k="Current" v="M.Tech AI & DS, KLU" />
