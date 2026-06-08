@@ -113,35 +113,62 @@ function Portfolio() {
       <div className="rule mx-auto max-w-6xl" />
 
       {/* Projects */}
-      <Section id="projects" eyebrow="02 — Selected Project" title="Research">
-        <article className="grid md:grid-cols-12 gap-8">
-          <div className="md:col-span-4">
-            <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">2024 — Thesis</p>
-            <p className="mt-2 text-sm text-muted-foreground">PyTorch · Vision Transformers · Multi-modal · Docker · Flask</p>
-          </div>
-          <div className="md:col-span-8">
-            <h3 className="font-display text-3xl md:text-4xl leading-tight text-ink">
-              Advanced fracture diagnosis using a Hierarchical Vision Transformer
-              with Cross-Modal Attention.
-            </h3>
-            <p className="mt-5 text-foreground/80 leading-relaxed">
-              An H-VT classification system fusing X-ray, CT and MRI inputs through
-              CNN + transformer architectures and cross-modal attention. Layered
-              uncertainty quantification and explainable AI — attention maps,
-              feature attribution and interactive probing — to earn clinical trust.
-            </p>
-            <div className="mt-8 grid grid-cols-3 gap-4">
-              <Metric value="96.1%" label="Multi-modal accuracy" />
-              <Metric value="92.3%" label="Single-modality accuracy" />
-              <Metric value="−93%" label="Diagnostic time" />
+      <Section id="projects" eyebrow="02 — Selected Projects" title="Research">
+        <div className="space-y-16">
+          <article className="grid md:grid-cols-12 gap-8">
+            <div className="md:col-span-4">
+              <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">2024 — Thesis</p>
+              <p className="mt-2 text-sm text-muted-foreground">PyTorch · Vision Transformers · Multi-modal · Docker · Flask</p>
             </div>
-            <p className="mt-6 text-sm text-muted-foreground">
-              Validated on 54,900 images across a multi-center dataset. Deployed
-              via cloud + edge with Docker and Flask APIs; 93% of outputs rated
-              clinically actionable by specialists.
-            </p>
-          </div>
-        </article>
+            <div className="md:col-span-8">
+              <h3 className="font-display text-3xl md:text-4xl leading-tight text-ink">
+                Advanced fracture diagnosis using a Hierarchical Vision Transformer
+                with Cross-Modal Attention.
+              </h3>
+              <p className="mt-5 text-foreground/80 leading-relaxed">
+                An H-VT classification system fusing X-ray, CT and MRI inputs through
+                CNN + transformer architectures and cross-modal attention. Layered
+                uncertainty quantification and explainable AI — attention maps,
+                feature attribution and interactive probing — to earn clinical trust.
+              </p>
+              <div className="mt-8 grid grid-cols-3 gap-4">
+                <Metric value="96.1%" label="Multi-modal accuracy" />
+                <Metric value="92.3%" label="Single-modality accuracy" />
+                <Metric value="−93%" label="Diagnostic time" />
+              </div>
+              <p className="mt-6 text-sm text-muted-foreground">
+                Validated on 54,900 images across a multi-center dataset. Deployed
+                via cloud + edge with Docker and Flask APIs; 93% of outputs rated
+                clinically actionable by specialists.
+              </p>
+            </div>
+          </article>
+
+          <article className="grid md:grid-cols-12 gap-8">
+            <div className="md:col-span-4">
+              <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">2025 — Research</p>
+              <p className="mt-2 text-sm text-muted-foreground">PyTorch · Hugging Face · Librosa · OpenCV · SHAP</p>
+            </div>
+            <div className="md:col-span-8">
+              <h3 className="font-display text-3xl md:text-4xl leading-tight text-ink">
+                Multimodal emotion recognition with explainable AI across text,
+                audio and live video — <span className="italic">Telugu, Hindi &amp; English</span>.
+              </h3>
+              <p className="mt-5 text-foreground/80 leading-relaxed">
+                A multilingual pipeline that extracts text features via Hugging Face
+                transformers, audio features via Librosa and facial cues via OpenCV,
+                then fuses them through multimodal techniques and trains DL models
+                to predict emotion. SHAP and LIME surface per-modality contributions
+                so each prediction is auditable, not a black box.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-1.5">
+                {["Python", "PyTorch", "Transformers", "Librosa", "OpenCV", "SHAP", "LIME", "Multimodal Fusion"].map((t) => (
+                  <span key={t} className="font-mono text-[11px] px-2 py-1 border border-border rounded-full text-muted-foreground">{t}</span>
+                ))}
+              </div>
+            </div>
+          </article>
+        </div>
       </Section>
 
       <div className="rule mx-auto max-w-6xl" />
