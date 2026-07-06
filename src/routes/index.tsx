@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Cloud, Cog, Bug, Kanban } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download } from "lucide-react";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
 
@@ -87,18 +87,6 @@ function Portfolio() {
               <Download className="w-4 h-4" /> Download Resume
             </a>
           </div>
-        </div>
-      </section>
-
-      {/* Professional Highlights */}
-      <section className="mx-auto max-w-6xl px-6 py-12">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground mb-6">Professional Highlights</p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
-          <Highlight icon={<Cloud className="w-5 h-5" />} label="AWS" />
-          <Highlight icon={<Cog className="w-5 h-5" />} label="Jenkins CI/CD" />
-          <Highlight icon={<Bug className="w-5 h-5" />} label="Selenium" />
-          <Highlight icon={<Github className="w-5 h-5" />} label="GitHub" />
-          <Highlight icon={<Kanban className="w-5 h-5" />} label="Jira" />
         </div>
       </section>
 
@@ -407,14 +395,5 @@ function ContactCard({ icon, label, value, href }: { icon: React.ReactNode; labe
       </div>
       <p className="mt-3 font-display text-xl">{value}</p>
     </a>
-  );
-}
-
-function Highlight({ icon, label }: { icon: React.ReactNode; label: string }) {
-  return (
-    <div className="flex items-center gap-3 px-4 py-3 border border-border rounded-md bg-surface">
-      <span className="text-accent">{icon}</span>
-      <span className="text-sm font-medium text-foreground">{label}</span>
-    </div>
   );
 }
