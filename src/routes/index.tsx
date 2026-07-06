@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Linkedin, Github, ArrowUpRight, MapPin } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight } from "lucide-react";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
@@ -269,9 +269,6 @@ function Portfolio() {
           <ContactCard icon={<Phone className="w-4 h-4" />} label="Phone (QA)" value="+974 7175 6426" href="tel:+97471756426" />
           <ContactCard icon={<Linkedin className="w-4 h-4" />} label="LinkedIn" value="sri-sai-vignesh-kadiyala" href="https://linkedin.com/in/sri-sai-vignesh-kadiyala-1b0633191" />
           <ContactCard icon={<Github className="w-4 h-4" />} label="GitHub" value="VigneshKadiyala9999" href="https://github.com/VigneshKadiyala9999" />
-        </div>
-        <div className="mt-12 flex items-center gap-2 text-sm text-muted-foreground">
-          <MapPin className="w-4 h-4" /> Vijayawada, Krishna · Open to relocation
         </div>
       </section>
 
