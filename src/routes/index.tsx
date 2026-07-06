@@ -270,9 +270,6 @@ function Portfolio() {
           <ContactCard icon={<Linkedin className="w-4 h-4" />} label="LinkedIn" value="sri-sai-vignesh-kadiyala" href="https://linkedin.com/in/sri-sai-vignesh-kadiyala-1b0633191" />
           <ContactCard icon={<Github className="w-4 h-4" />} label="GitHub" value="VigneshKadiyala9999" href="https://github.com/VigneshKadiyala9999" />
         </div>
-        <div className="mt-12 flex items-center gap-2 text-sm text-muted-foreground">
-          <MapPin className="w-4 h-4" /> Vijayawada, Krishna · Open to relocation
-        </div>
       </section>
 
       <footer className="border-t border-border">
