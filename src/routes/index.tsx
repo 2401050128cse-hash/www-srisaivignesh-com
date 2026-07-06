@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Linkedin, Github, ArrowUpRight } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download } from "lucide-react";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
+import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
 
 export const Route = createFileRoute("/")({
   component: Portfolio,
@@ -78,6 +79,13 @@ function Portfolio() {
             <Stat k="Current" v="M.Tech AI & DS, KLU" />
             <Stat k="Stack" v="Selenium · TestNG · Python · PyTorch" />
             <Stat k="Certified" v="AWS · Aviatrix · Oracle Fusion" />
+            <a
+              href={resumePdf.url}
+              download
+              className="inline-flex items-center gap-2 px-4 py-2.5 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
+            >
+              <Download className="w-4 h-4" /> Download Resume
+            </a>
           </div>
         </div>
       </section>
