@@ -102,11 +102,11 @@ function Portfolio() {
             location="Hyderabad"
             bullets={[
               "Built and maintained Selenium WebDriver + TestNG automation suites with the Page Object Model, integrated into Jenkins CI via Maven.",
-              "Executed regression, smoke and functional cycles across QA environments; triaged and escalated critical defects to dev teams.",
-              "Owned test scripts end-to-end: element locators, WebDriver methods, Java + TestNG annotations, debugging and enhancements.",
-              "Partnered with clients and BAs in weekly status reviews; delivered individual contributor tasks on time with quality.",
+              "Executed regression, smoke, and functional cycles across QA environments; triaged and escalated critical defects to dev teams.",
+              "Owned test scripts end-to-end: element locators, WebDriver methods, Java + TestNG annotations, debugging, and enhancements.",
+              "Partnered with clients and BAs in weekly status reviews; delivered individual contributor tasks on time and with quality.",
             ]}
-            tags={["Selenium", "TestNG", "Java", "Maven", "Jenkins", "JIRA", "POM"]}
+            tags={["Selenium", "TestNG", "Java", "Maven", "Jenkins", "Jira", "POM"]}
           />
           <Role
             company="Gemini Consulting & Services — Drupal Engagement"
@@ -114,8 +114,8 @@ function Portfolio() {
             period="Sep 2023 — Dec 2023"
             location="Hyderabad · Team of 4"
             bullets={[
-              "Authored test cases, executed manual test cycles and tracked defects in JIRA.",
-              "Modified database stored procedures, functions and triggers per evolving requirements.",
+              "Authored test cases, executed manual test cycles, and tracked defects in JIRA.",
+              "Modified database stored procedures, functions, and triggers per evolving requirements.",
               "Customized reports and provided technical support and training to end users.",
             ]}
             tags={["Manual QA", "JIRA", "SQL", "Drupal"]}
