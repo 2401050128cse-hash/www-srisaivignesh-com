@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Linkedin, Github, ArrowUpRight, MapPin } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight } from "lucide-react";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
