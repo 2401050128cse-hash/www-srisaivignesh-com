@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Sparkles, MessageSquareCode, FlaskConical, Bug } from "lucide-react";
 import {
   SiJenkins, SiSelenium, SiGithub, SiJira, SiApachemaven, SiPostman,
-  SiSap, SiLinux, SiDocker, SiTrello, SiAmazon,
+  SiSap, SiLinux, SiDocker, SiTrello, SiAmazonwebservices,
 } from "react-icons/si";
 import type { IconType } from "react-icons";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
