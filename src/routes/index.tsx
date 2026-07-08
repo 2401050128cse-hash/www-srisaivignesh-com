@@ -32,6 +32,7 @@ export const Route = createFileRoute("/")({
 });
 
 const NAV = [
+  ["top", "Home"],
   ["work", "Work"],
   ["projects", "Projects"],
   ["skills", "Skills"],
