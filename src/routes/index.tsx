@@ -1,7 +1,31 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Sparkles, MessageSquareCode, FlaskConical } from "lucide-react";
+import {
+  SiJenkins, SiSelenium, SiGithub, SiJira, SiApachemaven, SiPostman,
+  SiSap, SiLinux, SiDocker, SiTrello,
+} from "react-icons/si";
+import { FaAws, FaBug } from "react-icons/fa";
+import type { IconType } from "react-icons";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
+
+const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ className?: string }> }[] = [
+  { label: "AWS", Icon: FaAws },
+  { label: "Jenkins CI/CD", Icon: SiJenkins },
+  { label: "Selenium", Icon: SiSelenium },
+  { label: "GitHub", Icon: SiGithub },
+  { label: "Jira", Icon: SiJira },
+  { label: "Maven", Icon: SiApachemaven },
+  { label: "Postman", Icon: SiPostman },
+  { label: "SAP BASIS", Icon: SiSap },
+  { label: "Linux", Icon: SiLinux },
+  { label: "Docker", Icon: SiDocker },
+  { label: "Trello", Icon: SiTrello },
+  { label: "AI", Icon: Sparkles },
+  { label: "Prompting", Icon: MessageSquareCode },
+  { label: "AI Testing", Icon: FlaskConical },
+  { label: "Bugzilla", Icon: FaBug },
+];
 
 export const Route = createFileRoute("/")({
   component: Portfolio,
@@ -92,8 +116,34 @@ function Portfolio() {
 
       <div className="rule mx-auto max-w-6xl" />
 
+      {/* Professional Highlights */}
+      <section id="highlights" className="mx-auto max-w-6xl px-6 py-20">
+        <div className="grid md:grid-cols-12 gap-8 mb-10">
+          <p className="md:col-span-4 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground pt-2">
+            ✦ — Professional Highlights
+          </p>
+          <h2 className="md:col-span-8 font-display text-4xl md:text-5xl text-ink">
+            Tools I <span className="italic text-accent">work with</span>.
+          </h2>
+        </div>
+        <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+          {HIGHLIGHTS.map(({ label, Icon }) => (
+            <li
+              key={label}
+              className="group flex items-center gap-3 px-4 py-3 border border-border rounded-md bg-surface hover:bg-ink hover:text-background hover:border-ink transition-colors"
+            >
+              <Icon className="w-5 h-5 shrink-0 text-accent group-hover:text-background transition-colors" />
+              <span className="text-sm font-medium truncate">{label}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <div className="rule mx-auto max-w-6xl" />
+
       {/* Work */}
       <Section id="work" eyebrow="01 — Experience" title="Work">
+
         <div className="space-y-12">
           <Role
             company="Gemini Consulting & Services Pvt. Ltd."
