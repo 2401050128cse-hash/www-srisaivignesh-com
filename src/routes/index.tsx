@@ -116,8 +116,34 @@ function Portfolio() {
 
       <div className="rule mx-auto max-w-6xl" />
 
+      {/* Professional Highlights */}
+      <section id="highlights" className="mx-auto max-w-6xl px-6 py-20">
+        <div className="grid md:grid-cols-12 gap-8 mb-10">
+          <p className="md:col-span-4 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground pt-2">
+            ✦ — Professional Highlights
+          </p>
+          <h2 className="md:col-span-8 font-display text-4xl md:text-5xl text-ink">
+            Tools I <span className="italic text-accent">work with</span>.
+          </h2>
+        </div>
+        <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+          {HIGHLIGHTS.map(({ label, Icon }) => (
+            <li
+              key={label}
+              className="group flex items-center gap-3 px-4 py-3 border border-border rounded-md bg-surface hover:bg-ink hover:text-background hover:border-ink transition-colors"
+            >
+              <Icon className="w-5 h-5 shrink-0 text-accent group-hover:text-background transition-colors" />
+              <span className="text-sm font-medium truncate">{label}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <div className="rule mx-auto max-w-6xl" />
+
       {/* Work */}
       <Section id="work" eyebrow="01 — Experience" title="Work">
+
         <div className="space-y-12">
           <Role
             company="Gemini Consulting & Services Pvt. Ltd."
