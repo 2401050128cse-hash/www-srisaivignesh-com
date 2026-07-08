@@ -1,7 +1,30 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Sparkles, MessageSquareCode, FlaskConical, Bug } from "lucide-react";
+import {
+  SiJenkins, SiSelenium, SiGithub, SiJira, SiApachemaven, SiPostman,
+  SiSap, SiLinux, SiDocker, SiTrello, SiAmazon,
+} from "react-icons/si";
+import type { IconType } from "react-icons";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
+
+const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ className?: string }> }[] = [
+  { label: "AWS", Icon: SiAmazon },
+  { label: "Jenkins CI/CD", Icon: SiJenkins },
+  { label: "Selenium", Icon: SiSelenium },
+  { label: "GitHub", Icon: SiGithub },
+  { label: "Jira", Icon: SiJira },
+  { label: "Maven", Icon: SiApachemaven },
+  { label: "Postman", Icon: SiPostman },
+  { label: "SAP BASIS", Icon: SiSap },
+  { label: "Linux", Icon: SiLinux },
+  { label: "Docker", Icon: SiDocker },
+  { label: "Trello", Icon: SiTrello },
+  { label: "AI", Icon: Sparkles },
+  { label: "Prompting", Icon: MessageSquareCode },
+  { label: "AI Testing", Icon: FlaskConical },
+  { label: "Bugzilla", Icon: Bug },
+];
 
 export const Route = createFileRoute("/")({
   component: Portfolio,
