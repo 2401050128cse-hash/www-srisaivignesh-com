@@ -68,7 +68,7 @@ function Portfolio() {
       {/* Hero */}
       <section id="top" className="mx-auto max-w-6xl px-6 pt-20 pb-28">
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground mb-8">
-          ◍ Available for opportunities
+          ◍ Vijayawada, India · Available for opportunities
         </p>
         <div className="grid md:grid-cols-12 gap-8 items-end">
           <h1 className="md:col-span-8 font-display text-[clamp(2.75rem,9vw,7rem)] leading-[0.95] tracking-tight text-ink">
