@@ -1,15 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Sparkles, MessageSquareCode, FlaskConical, Bug } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Sparkles, MessageSquareCode, FlaskConical } from "lucide-react";
 import {
   SiJenkins, SiSelenium, SiGithub, SiJira, SiApachemaven, SiPostman,
-  SiSap, SiLinux, SiDocker, SiTrello, SiAmazonwebservices,
+  SiSap, SiLinux, SiDocker, SiTrello,
 } from "react-icons/si";
+import { FaAws, FaBug } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
 
 const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ className?: string }> }[] = [
-  { label: "AWS", Icon: SiAmazon },
+  { label: "AWS", Icon: FaAws },
   { label: "Jenkins CI/CD", Icon: SiJenkins },
   { label: "Selenium", Icon: SiSelenium },
   { label: "GitHub", Icon: SiGithub },
@@ -23,7 +24,7 @@ const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ classN
   { label: "AI", Icon: Sparkles },
   { label: "Prompting", Icon: MessageSquareCode },
   { label: "AI Testing", Icon: FlaskConical },
-  { label: "Bugzilla", Icon: Bug },
+  { label: "Bugzilla", Icon: FaBug },
 ];
 
 export const Route = createFileRoute("/")({
