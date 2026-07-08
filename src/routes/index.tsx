@@ -83,9 +83,6 @@ function Portfolio() {
                 className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
               />
             </div>
-            <p className="absolute -bottom-3 -left-3 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground bg-background px-2 py-1 border border-border">
-              ◍ 2026
-            </p>
           </div>
         </div>
         <div className="mt-16 grid md:grid-cols-12 gap-8 items-start">
