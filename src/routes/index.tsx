@@ -198,7 +198,7 @@ function Portfolio() {
           <Role
             company="QSpiders — Software Testing Internship"
             title="Manual + Automation Testing Trainee"
-            period="Internship"
+            period=""
             location="Software Testing Training"
             bullets={[
               "Learned Manual Testing, Selenium Automation Testing, Core Java, and SQL.",
