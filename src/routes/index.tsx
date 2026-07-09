@@ -103,13 +103,23 @@ function Portfolio() {
             <Stat k="Current" v="M.Tech AI & DS, KLU" />
             <Stat k="Stack" v="Selenium · TestNG · Python · PyTorch" />
             <Stat k="Certified" v="AWS · Aviatrix · Oracle Fusion" />
-            <a
-              href={resumePdf.url}
-              download
-              className="inline-flex items-center gap-2 px-4 py-2.5 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
-            >
-              <Download className="w-4 h-4" /> Download Resume
-            </a>
+            <div className="flex flex-wrap gap-2">
+              <a
+                href={resumePdf.url}
+                download
+                className="inline-flex items-center gap-2 px-4 py-2.5 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
+              >
+                <Download className="w-4 h-4" /> Download Resume
+              </a>
+              <a
+                href={resumePdf.url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2.5 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
+              >
+                <ArrowUpRight className="w-4 h-4" /> View Resume
+              </a>
+            </div>
           </div>
         </div>
       </section>
