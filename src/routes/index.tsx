@@ -180,6 +180,7 @@ function Portfolio() {
               "Completed real-time project practice and interview preparation for SAP support roles.",
             ]}
             tags={["SAP GUI", "STMS", "Solution Manager", "SM21", "SM50/SM51", "SM37", "SU01", "SPRO"]}
+            certificate={{ url: sapBasisCert.url, label: "Download Certificate" }}
           />
           <Role
             company="AORS — Internship"
