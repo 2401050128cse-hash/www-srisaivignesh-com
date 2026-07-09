@@ -195,6 +195,26 @@ function Portfolio() {
             ]}
             tags={["Python", "NLP", "Conversational AI", "Prompt Engineering", "Chatbots"]}
           />
+          <Role
+            company="QSpiders — Software Testing Internship"
+            title="Manual + Automation Testing Trainee"
+            period="Internship"
+            location="Software Testing Training"
+            bullets={[
+              "Learned Manual Testing, Selenium Automation Testing, Core Java, and SQL.",
+              "Gained knowledge of the Software Development Life Cycle (SDLC) and Software Testing Life Cycle (STLC).",
+              "Designed and executed test cases and reported defects using the Defect Life Cycle.",
+              "Performed smoke, sanity, functional, regression, integration, system, and UAT testing.",
+              "Automated web applications using Selenium WebDriver with Java.",
+              "Worked with XPath, CSS selectors, WebDriver methods, waits, alerts, frames, windows, and dropdowns.",
+              "Built automation scripts using TestNG and managed dependencies with Maven.",
+              "Applied Object-Oriented Programming (OOP) concepts in Core Java.",
+              "Wrote SQL queries using joins, subqueries, aggregate functions, and CRUD operations for database validation.",
+              "Used Eclipse IDE, Git/GitHub (basics), and WebDriverManager for automation development.",
+            ]}
+            tags={["Manual Testing", "Selenium WebDriver", "Core Java", "TestNG", "Maven", "SQL", "SDLC", "STLC", "Eclipse", "Git"]}
+            certificate={{ url: qspidersCert.url, label: "Download Certificate" }}
+          />
         </div>
       </Section>
 
