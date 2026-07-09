@@ -8,6 +8,7 @@ import { FaAws, FaBug } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
+import sapBasisCert from "@/assets/Vignesh_SAP_BASIS_certificate.pdf.asset.json";
 
 const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ className?: string }> }[] = [
   { label: "AWS", Icon: FaAws },
