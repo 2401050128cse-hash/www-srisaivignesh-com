@@ -361,8 +361,9 @@ function Stat({ k, v }: { k: string; v: string }) {
   );
 }
 
-function Role({ company, title, period, location, bullets, tags }: {
+function Role({ company, title, period, location, bullets, tags, certificate }: {
   company: string; title: string; period: string; location: string; bullets: string[]; tags: string[];
+  certificate?: { url: string; label: string };
 }) {
   return (
     <article className="group">
@@ -384,6 +385,15 @@ function Role({ company, title, period, location, bullets, tags }: {
           <span key={t} className="font-mono text-[11px] px-2 py-1 border border-border rounded-full text-muted-foreground">{t}</span>
         ))}
       </div>
+      {certificate && (
+        <a
+          href={certificate.url}
+          download
+          className="mt-5 inline-flex items-center gap-2 px-4 py-2 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
+        >
+          <Download className="w-4 h-4" /> {certificate.label}
+        </a>
+      )}
     </article>
   );
 }
