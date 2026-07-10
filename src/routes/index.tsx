@@ -10,6 +10,7 @@ import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
 import sapBasisCert from "@/assets/Vignesh_SAP_BASIS_certificate.pdf.asset.json";
 import qspidersCert from "@/assets/Q_Spider_software_testing_certificate.pdf.asset.json";
+import aorsCert from "@/assets/Vignesh_AI_ChatBots_Certificate_AORSDCN357.pdf.asset.json";
 
 const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ className?: string }> }[] = [
   { label: "AWS", Icon: FaAws },
@@ -196,6 +197,7 @@ function Portfolio() {
               "Recognised for performance, dedication and successful project delivery; certificate awarded 27 May 2026.",
             ]}
             tags={["Python", "NLP", "Conversational AI", "Prompt Engineering", "Chatbots"]}
+            certificate={{ url: aorsCert.url, label: "Download Certificate" }}
           />
           <Role
             company="QSpiders — Software Testing Internship"
