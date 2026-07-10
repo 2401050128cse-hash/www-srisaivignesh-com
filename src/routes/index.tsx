@@ -448,7 +448,7 @@ function SkillBlock({ label, items, stacked = false }: { label: string; items: s
   );
 }
 
-function EduRow({ degree, school, period, score }: { degree: string; school: string; period: string; score: string }) {
+function EduRow({ degree, school, period, score }: { degree: string; school: string; period: string; score?: string }) {
   return (
     <div className="grid md:grid-cols-12 gap-4 items-baseline border-b border-border pb-6">
       <p className="md:col-span-2 font-mono text-xs text-muted-foreground">{period}</p>
@@ -456,7 +456,7 @@ function EduRow({ degree, school, period, score }: { degree: string; school: str
         <h3 className="font-display text-xl text-ink">{degree}</h3>
         <p className="text-sm text-muted-foreground mt-1">{school}</p>
       </div>
-      <p className="md:col-span-3 md:text-right font-mono text-sm text-accent">{score}</p>
+      {score && <p className="md:col-span-3 md:text-right font-mono text-sm text-accent">{score}</p>}
     </div>
   );
 }
