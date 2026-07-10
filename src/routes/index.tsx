@@ -78,8 +78,8 @@ function Portfolio() {
             Sri Sai Vignesh<br />
             <span className="italic font-normal text-accent">Kadiyala.</span>
           </h1>
-          <div className="md:col-span-4 relative">
-            <div className="aspect-[4/5] overflow-hidden rounded-sm border border-border bg-surface">
+          <div className="md:col-span-4 relative flex justify-center md:justify-end">
+            <div className="aspect-square w-56 md:w-full max-w-xs overflow-hidden rounded-full border border-border bg-surface">
               <img
                 src={vigneshPhoto.url}
                 alt="Sri Sai Vignesh Kadiyala — portrait"
