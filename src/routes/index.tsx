@@ -321,19 +321,16 @@ function Portfolio() {
             degree="M.Tech in AI & Data Science"
             school="KLU University, Vaddeswaram"
             period="2024 — 2026"
-            score="CGPA 9.00 / 10"
           />
           <EduRow
             degree="B.Tech in Mechanical Engineering"
             school="VLITS · JNTUK, Guntur"
             period="2017 — 2022"
-            score="CGPA 6.75 / 10"
           />
           <EduRow
             degree="Senior Secondary"
             school="Vignan Junior College, Guntur"
             period="2015 — 2017"
-            score="70.7%"
           />
         </div>
       </Section>
@@ -451,7 +448,7 @@ function SkillBlock({ label, items, stacked = false }: { label: string; items: s
   );
 }
 
-function EduRow({ degree, school, period, score }: { degree: string; school: string; period: string; score: string }) {
+function EduRow({ degree, school, period, score }: { degree: string; school: string; period: string; score?: string }) {
   return (
     <div className="grid md:grid-cols-12 gap-4 items-baseline border-b border-border pb-6">
       <p className="md:col-span-2 font-mono text-xs text-muted-foreground">{period}</p>
@@ -459,7 +456,7 @@ function EduRow({ degree, school, period, score }: { degree: string; school: str
         <h3 className="font-display text-xl text-ink">{degree}</h3>
         <p className="text-sm text-muted-foreground mt-1">{school}</p>
       </div>
-      <p className="md:col-span-3 md:text-right font-mono text-sm text-accent">{score}</p>
+      {score && <p className="md:col-span-3 md:text-right font-mono text-sm text-accent">{score}</p>}
     </div>
   );
 }
