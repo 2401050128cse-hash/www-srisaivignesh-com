@@ -111,14 +111,6 @@ function Portfolio() {
               >
                 <Download className="w-4 h-4" /> Download Resume
               </a>
-              <a
-                href={resumePdf.url}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
-              >
-                <ArrowUpRight className="w-4 h-4" /> View Resume
-              </a>
             </div>
           </div>
         </div>
