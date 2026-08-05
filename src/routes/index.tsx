@@ -346,7 +346,7 @@ function Portfolio() {
           <EduRow
             degree="B.Tech in Mechanical Engineering"
             school="VLITS · JNTUK, Guntur"
-            period="2017 — 2022"
+            period="2017 — 2021"
           />
           <EduRow
             degree="Senior Secondary"
