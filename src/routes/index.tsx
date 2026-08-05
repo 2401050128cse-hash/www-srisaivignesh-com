@@ -11,6 +11,8 @@ import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
 import sapBasisCert from "@/assets/Vignesh_SAP_BASIS_certificate.pdf.asset.json";
 import qspidersCert from "@/assets/Q_Spider_software_testing_certificate.pdf.asset.json";
 import aorsCert from "@/assets/Vignesh_AI_ChatBots_Certificate_AORSDCN357.pdf.asset.json";
+import zidioTrainingCert from "@/assets/Zidio_UIUX_training_certificate.pdf.asset.json";
+import zidioCert from "@/assets/Zidio_UIUX_certificate.pdf.asset.json";
 
 const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ className?: string }> }[] = [
   { label: "AWS", Icon: FaAws },
