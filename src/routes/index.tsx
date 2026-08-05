@@ -11,6 +11,8 @@ import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
 import sapBasisCert from "@/assets/Vignesh_SAP_BASIS_certificate.pdf.asset.json";
 import qspidersCert from "@/assets/Q_Spider_software_testing_certificate.pdf.asset.json";
 import aorsCert from "@/assets/Vignesh_AI_ChatBots_Certificate_AORSDCN357.pdf.asset.json";
+import zidioTrainingCert from "@/assets/Zidio_UIUX_training_certificate.pdf.asset.json";
+import zidioCert from "@/assets/Zidio_UIUX_certificate.pdf.asset.json";
 
 const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ className?: string }> }[] = [
   { label: "AWS", Icon: FaAws },
@@ -219,6 +221,25 @@ function Portfolio() {
             tags={["Manual Testing", "Selenium WebDriver", "Core Java", "TestNG", "Maven", "SQL", "SDLC", "STLC", "Eclipse", "Git"]}
             certificate={{ url: qspidersCert.url, label: "Download Certificate" }}
           />
+          <Role
+            company="Zidio Development — Internship"
+            title="UI/UX Design Intern"
+            location="Remote"
+            period=""
+            bullets={[
+              "Designed wireframes, mockups, and interactive prototypes for web and mobile applications.",
+              "Applied UI/UX design principles, user-centered methodologies, and usability best practices.",
+              "Worked with Figma, Adobe XD, and Canva to build and iterate on interface designs.",
+              "Created responsive, user-friendly interfaces with consistent design systems.",
+              "Collaborated with developers and mentors throughout the design process on real-world projects.",
+              "Improved problem-solving, communication, and teamwork skills.",
+            ]}
+            tags={["Figma", "Adobe XD", "Canva", "Wireframing", "Prototyping", "Responsive Design", "Design Systems"]}
+            certificates={[
+              { url: zidioCert.url, label: "Download Certificate" },
+              { url: zidioTrainingCert.url, label: "Download Training Certificate" },
+            ]}
+          />
         </div>
       </Section>
 
@@ -383,10 +404,12 @@ function Stat({ k, v }: { k: string; v: string }) {
   );
 }
 
-function Role({ company, title, period, location, bullets, tags, certificate }: {
+function Role({ company, title, period, location, bullets, tags, certificate, certificates }: {
   company: string; title: string; period: string; location: string; bullets: string[]; tags: string[];
   certificate?: { url: string; label: string };
+  certificates?: { url: string; label: string }[];
 }) {
+  const certs = certificates ?? (certificate ? [certificate] : []);
   return (
     <article className="group">
       <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
@@ -407,14 +430,19 @@ function Role({ company, title, period, location, bullets, tags, certificate }: 
           <span key={t} className="font-mono text-[11px] px-2 py-1 border border-border rounded-full text-muted-foreground">{t}</span>
         ))}
       </div>
-      {certificate && (
-        <a
-          href={certificate.url}
-          download
-          className="mt-5 inline-flex items-center gap-2 px-4 py-2 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
-        >
-          <Download className="w-4 h-4" /> {certificate.label}
-        </a>
+      {certs.length > 0 && (
+        <div className="mt-5 flex flex-wrap gap-2">
+          {certs.map((c) => (
+            <a
+              key={c.url}
+              href={c.url}
+              download
+              className="inline-flex items-center gap-2 px-4 py-2 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
+            >
+              <Download className="w-4 h-4" /> {c.label}
+            </a>
+          ))}
+        </div>
       )}
     </article>
   );
