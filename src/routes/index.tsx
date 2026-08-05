@@ -383,10 +383,12 @@ function Stat({ k, v }: { k: string; v: string }) {
   );
 }
 
-function Role({ company, title, period, location, bullets, tags, certificate }: {
+function Role({ company, title, period, location, bullets, tags, certificate, certificates }: {
   company: string; title: string; period: string; location: string; bullets: string[]; tags: string[];
   certificate?: { url: string; label: string };
+  certificates?: { url: string; label: string }[];
 }) {
+  const certs = certificates ?? (certificate ? [certificate] : []);
   return (
     <article className="group">
       <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
