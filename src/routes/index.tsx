@@ -221,6 +221,25 @@ function Portfolio() {
             tags={["Manual Testing", "Selenium WebDriver", "Core Java", "TestNG", "Maven", "SQL", "SDLC", "STLC", "Eclipse", "Git"]}
             certificate={{ url: qspidersCert.url, label: "Download Certificate" }}
           />
+          <Role
+            company="Zidio Development — Internship"
+            title="UI/UX Design Intern"
+            location="Remote"
+            period=""
+            bullets={[
+              "Designed wireframes, mockups, and interactive prototypes for web and mobile applications.",
+              "Applied UI/UX design principles, user-centered methodologies, and usability best practices.",
+              "Worked with Figma, Adobe XD, and Canva to build and iterate on interface designs.",
+              "Created responsive, user-friendly interfaces with consistent design systems.",
+              "Collaborated with developers and mentors throughout the design process on real-world projects.",
+              "Improved problem-solving, communication, and teamwork skills.",
+            ]}
+            tags={["Figma", "Adobe XD", "Canva", "Wireframing", "Prototyping", "Responsive Design", "Design Systems"]}
+            certificates={[
+              { url: zidioCert.url, label: "Download Certificate" },
+              { url: zidioTrainingCert.url, label: "Download Training Certificate" },
+            ]}
+          />
         </div>
       </Section>
 
