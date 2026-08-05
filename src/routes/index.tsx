@@ -409,14 +409,19 @@ function Role({ company, title, period, location, bullets, tags, certificate, ce
           <span key={t} className="font-mono text-[11px] px-2 py-1 border border-border rounded-full text-muted-foreground">{t}</span>
         ))}
       </div>
-      {certificate && (
-        <a
-          href={certificate.url}
-          download
-          className="mt-5 inline-flex items-center gap-2 px-4 py-2 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
-        >
-          <Download className="w-4 h-4" /> {certificate.label}
-        </a>
+      {certs.length > 0 && (
+        <div className="mt-5 flex flex-wrap gap-2">
+          {certs.map((c) => (
+            <a
+              key={c.url}
+              href={c.url}
+              download
+              className="inline-flex items-center gap-2 px-4 py-2 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
+            >
+              <Download className="w-4 h-4" /> {c.label}
+            </a>
+          ))}
+        </div>
       )}
     </article>
   );
