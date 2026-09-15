@@ -103,7 +103,7 @@ function Portfolio() {
           </div>
           <div className="md:col-span-5 md:pl-8 md:border-l border-border space-y-4 text-sm">
             <Stat k="Experience" v="1y 4m · QA Automation" />
-            <Stat k="Current" v="M.Tech AI & DS, KLU" />
+            <Stat k="Completed" v="M.Tech AI & DS, KLU" />
             <Stat k="Stack" v="Selenium · TestNG · Python · PyTorch" />
             <Stat k="Certified" v="AWS · Aviatrix · Oracle Fusion" />
             <div className="flex flex-wrap gap-2">
