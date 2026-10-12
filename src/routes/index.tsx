@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Sparkles, MessageSquareCode, FlaskConical } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Sparkles, MessageSquareCode, FlaskConical, Workflow } from "lucide-react";
 import {
   SiJenkins, SiSelenium, SiGithub, SiJira, SiApachemaven, SiPostman,
   SiSap, SiLinux, SiDocker, SiTrello,
+  SiTerraform, SiKubernetes, SiAnsible, SiRedhat, SiPython,
 } from "react-icons/si";
 import { FaAws, FaBug } from "react-icons/fa";
 import type { IconType } from "react-icons";
@@ -30,6 +31,12 @@ const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ classN
   { label: "Prompting", Icon: MessageSquareCode },
   { label: "AI Testing", Icon: FlaskConical },
   { label: "Bugzilla", Icon: FaBug },
+  { label: "Terraform", Icon: SiTerraform },
+  { label: "Kubernetes", Icon: SiKubernetes },
+  { label: "Ansible", Icon: SiAnsible },
+  { label: "RHEL", Icon: SiRedhat },
+  { label: "Automation", Icon: Workflow },
+  { label: "Python Scripting", Icon: SiPython },
 ];
 
 export const Route = createFileRoute("/")({
