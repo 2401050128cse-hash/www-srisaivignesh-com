@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Sparkles, MessageSquareCode, FlaskConical, Workflow, Server, Rocket } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, ArrowUpRight, Download, Sparkles, MessageSquareCode, FlaskConical, Workflow, Server, Rocket, ShieldCheck } from "lucide-react";
 import {
   SiJenkins, SiSelenium, SiGithub, SiJira, SiApachemaven, SiPostman,
   SiSap, SiLinux, SiDocker, SiTrello,
@@ -44,6 +44,8 @@ const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ classN
   { label: "Deployment", Icon: Rocket },
   { label: "JavaScript", Icon: SiJavascript },
   { label: "Core Java", Icon: FaJava },
+  { label: "SAP HANA", Icon: SiSap },
+  { label: "SAP Security", Icon: ShieldCheck },
 ];
 
 export const Route = createFileRoute("/")({
