@@ -4,7 +4,7 @@ import {
   SiJenkins, SiSelenium, SiGithub, SiJira, SiApachemaven, SiPostman,
   SiSap, SiLinux, SiDocker, SiTrello,
   SiTerraform, SiKubernetes, SiAnsible, SiRedhat, SiPython,
-  SiNginx, SiVmware,
+  SiNginx, SiVmware, SiJavascript,
 } from "react-icons/si";
 import { FaAws, FaBug } from "react-icons/fa";
 import type { IconType } from "react-icons";
@@ -42,6 +42,7 @@ const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ classN
   { label: "VMware", Icon: SiVmware },
   { label: "Server Administration", Icon: Server },
   { label: "Deployment", Icon: Rocket },
+  { label: "JavaScript", Icon: SiJavascript },
 ];
 
 export const Route = createFileRoute("/")({
