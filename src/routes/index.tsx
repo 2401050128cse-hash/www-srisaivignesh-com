@@ -4,7 +4,7 @@ import {
   SiJenkins, SiSelenium, SiGithub, SiJira, SiApachemaven, SiPostman,
   SiSap, SiLinux, SiDocker, SiTrello,
   SiTerraform, SiKubernetes, SiAnsible, SiRedhat, SiPython,
-  SiNginx, SiVmware, SiJavascript,
+  SiNginx, SiVmware, SiJavascript, SiApachetomcat,
 } from "react-icons/si";
 import { FaAws, FaBug, FaJava } from "react-icons/fa";
 import type { IconType } from "react-icons";
@@ -46,6 +46,7 @@ const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ classN
   { label: "Core Java", Icon: FaJava },
   { label: "SAP HANA", Icon: SiSap },
   { label: "SAP Security", Icon: ShieldCheck },
+  { label: "Apache Tomcat", Icon: SiApachetomcat },
 ];
 
 export const Route = createFileRoute("/")({
@@ -255,6 +256,24 @@ function Portfolio() {
               { url: zidioCert.url, label: "Download Certificate" },
               { url: zidioTrainingCert.url, label: "Download Training Certificate" },
             ]}
+          />
+          <Role
+            company="Nipuna Technology Pvt. Ltd."
+            title="AWS Cloud & DevOps"
+            location="DevOps Training"
+            period=""
+            bullets={[
+              "AWS Cloud: EC2, S3, VPC, IAM, EBS, Load Balancer, Auto Scaling, and CloudWatch.",
+              "Jenkins: Installation, Jobs, Pipelines, CI/CD, Maven Integration, and Automated Builds.",
+              "Terraform: Infrastructure as Code (IaC), AWS Resource Provisioning, EC2, S3, Security Groups, and EBS.",
+              "Ansible: Installation, Inventory, Playbooks, Modules, Roles, and Configuration Management.",
+              "GitHub: Repositories, Git Commands, Branching, Merging, Version Control, and Jenkins Integration.",
+              "Docker: Images, Containers, Dockerfiles, Docker Hub, Volumes, Networks, and Docker Compose.",
+              "Apache Tomcat: Installation, Configuration, Server Management, and WAR File Deployment.",
+              "Kubernetes: Clusters, Nodes, Pods, Deployments, Services, Scaling, and Container Orchestration.",
+              "CI/CD Pipeline: Automated Build, Testing, Deployment, Infrastructure Provisioning, and Application Monitoring.",
+            ]}
+            tags={["AWS", "Jenkins", "Terraform", "Ansible", "GitHub", "Docker", "Apache Tomcat", "Kubernetes", "CI/CD", "CloudWatch", "VPC", "IAM"]}
           />
         </div>
       </Section>
