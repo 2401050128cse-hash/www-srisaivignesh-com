@@ -6,7 +6,7 @@ import {
   SiTerraform, SiKubernetes, SiAnsible, SiRedhat, SiPython,
   SiNginx, SiVmware, SiJavascript,
 } from "react-icons/si";
-import { FaAws, FaBug } from "react-icons/fa";
+import { FaAws, FaBug, FaJava } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
 import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
@@ -43,6 +43,7 @@ const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ classN
   { label: "Server Administration", Icon: Server },
   { label: "Deployment", Icon: Rocket },
   { label: "JavaScript", Icon: SiJavascript },
+  { label: "Core Java", Icon: FaJava },
 ];
 
 export const Route = createFileRoute("/")({
