@@ -9,7 +9,7 @@ import {
 import { FaAws, FaBug, FaJava } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
-import resumePdf from "@/assets/VIGNESH_RESUME_2-2.pdf.asset.json";
+import resumePdf from "@/assets/kadiyala_resume_updated_1.pdf.asset.json";
 import sapBasisCert from "@/assets/Vignesh_SAP_BASIS_certificate.pdf.asset.json";
 import qspidersCert from "@/assets/Q_Spider_software_testing_certificate.pdf.asset.json";
 import aorsCert from "@/assets/Vignesh_AI_ChatBots_Certificate_AORSDCN357.pdf.asset.json";
