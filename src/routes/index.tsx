@@ -9,7 +9,6 @@ import {
 import { FaAws, FaBug, FaJava } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import vigneshPhoto from "@/assets/vignesh.jpg.asset.json";
-import resumePdf from "@/assets/kadiyala_resume_updated_1.pdf.asset.json";
 import sapBasisCert from "@/assets/Vignesh_SAP_BASIS_certificate.pdf.asset.json";
 import qspidersCert from "@/assets/Q_Spider_software_testing_certificate.pdf.asset.json";
 import aorsCert from "@/assets/Vignesh_AI_ChatBots_Certificate_AORSDCN357.pdf.asset.json";
@@ -134,15 +133,6 @@ function Portfolio() {
             <Stat k="Completed" v="M.Tech AI & DS, KLU" />
             <Stat k="Stack" v="Selenium · TestNG · Python · PyTorch" />
             <Stat k="Certified" v="AWS · Aviatrix · Oracle Fusion" />
-            <div className="flex flex-wrap gap-2">
-              <a
-                href={resumePdf.url}
-                download
-                className="inline-flex items-center gap-2 px-4 py-2.5 border border-border rounded-md text-sm font-medium hover:bg-ink hover:text-background transition-colors"
-              >
-                <Download className="w-4 h-4" /> Download Resume
-              </a>
-            </div>
           </div>
         </div>
       </section>
