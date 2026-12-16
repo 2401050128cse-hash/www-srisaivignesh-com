@@ -15,6 +15,7 @@ import qspidersCert from "@/assets/Q_Spider_software_testing_certificate.pdf.ass
 import aorsCert from "@/assets/Vignesh_AI_ChatBots_Certificate_AORSDCN357.pdf.asset.json";
 import zidioTrainingCert from "@/assets/Zidio_UIUX_training_certificate.pdf.asset.json";
 import zidioCert from "@/assets/Zidio_UIUX_certificate.pdf.asset.json";
+import nipunaCert from "@/assets/Nipuna_AWS_DevOps_Certificate.pdf.asset.json";
 
 const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ className?: string }> }[] = [
   { label: "AWS", Icon: FaAws },
@@ -50,6 +51,16 @@ const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ classN
 ];
 
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Sri Sai Vignesh Kadiyala | DevOps, QA & AI Portfolio" },
+      { name: "description", content: "Portfolio of Sri Sai Vignesh Kadiyala, featuring AWS Cloud and DevOps training, QA automation experience, and AI research." },
+      { property: "og:title", content: "Sri Sai Vignesh Kadiyala | DevOps, QA & AI Portfolio" },
+      { property: "og:description", content: "Explore Sri Sai Vignesh Kadiyala's AWS Cloud and DevOps training, QA automation experience, and AI research." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: Portfolio,
 });
 
@@ -261,7 +272,7 @@ function Portfolio() {
             company="Nipuna Technology Pvt. Ltd."
             title="AWS Cloud & DevOps"
             location="DevOps Training"
-            period=""
+            period="July 2026 — Nov 2026"
             bullets={[
               "AWS Cloud: EC2, S3, VPC, IAM, EBS, Load Balancer, Auto Scaling, and CloudWatch.",
               "Jenkins: Installation, Jobs, Pipelines, CI/CD, Maven Integration, and Automated Builds.",
@@ -274,6 +285,7 @@ function Portfolio() {
               "CI/CD Pipeline: Automated Build, Testing, Deployment, Infrastructure Provisioning, and Application Monitoring.",
             ]}
             tags={["AWS", "Jenkins", "Terraform", "Ansible", "GitHub", "Docker", "Apache Tomcat", "Kubernetes", "CI/CD", "CloudWatch", "VPC", "IAM"]}
+            certificate={{ url: nipunaCert.url, label: "Download Certificate" }}
           />
         </div>
       </Section>
