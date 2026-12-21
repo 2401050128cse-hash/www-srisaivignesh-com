@@ -15,6 +15,7 @@ import aorsCert from "@/assets/Vignesh_AI_ChatBots_Certificate_AORSDCN357.pdf.as
 import zidioTrainingCert from "@/assets/Zidio_UIUX_training_certificate.pdf.asset.json";
 import zidioCert from "@/assets/Zidio_UIUX_certificate.pdf.asset.json";
 import nipunaCert from "@/assets/Nipuna_AWS_DevOps_Certificate.pdf.asset.json";
+import resume from "@/assets/kadiyala_resume_updated_2.pdf.asset.json";
 
 const HIGHLIGHTS: { label: string; Icon: IconType | React.ComponentType<{ className?: string }> }[] = [
   { label: "AWS", Icon: FaAws },
@@ -127,6 +128,13 @@ function Portfolio() {
               SAP system administration and data-driven AI solutions. Driven by continuous
               learning and improving software reliability through automation and intelligent systems.
             </p>
+            <a
+              href={resume.url}
+              download="Kadiyala_Resume.pdf"
+              className="mt-6 inline-flex items-center gap-2 rounded-md bg-ink px-5 py-3 text-sm font-medium text-background transition-colors hover:bg-accent"
+            >
+              <Download className="h-4 w-4" /> Download Resume
+            </a>
           </div>
           <div className="md:col-span-5 md:pl-8 md:border-l border-border space-y-4 text-sm">
             <Stat k="Experience" v="1y 4m · QA Automation" />
